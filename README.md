@@ -1,133 +1,180 @@
-Store Assistant AI Agent
-https://share.chatling.ai/s/m8ttgDjWst7WcBa
+# 🛍️ Store Assistant AI Agent
 
+🔗 **Live Demo:** https://share.chatling.ai/s/m8ttgDjWst7WcBa
 
-An AI-powered customer support chatbot designed for an online clothing store.
-The agent answers customer questions about products, services, orders, and policies using a retail shopping dataset and GPT-5.1.
+An AI-powered **customer support chatbot** designed for an online clothing store.
+The agent answers customer questions about **products, services, orders, and policies** using a retail shopping dataset and **GPT-5.1**.
 
-This assistant was built using **Chatling.ai** and trained with data from a public Kaggle dataset.
+This assistant was built using **Chatling.ai** and trained with a public **Kaggle dataset**.
 
+---
 
-Project Overview
+# 📌 Project Overview
 
-The Store Assistant AI Agent helps automate customer service by answering common questions such as:
- Available products and categories
- Store services
- Shipping options
- Returns and exchanges
- Order tracking
- Customer support
+The **Store Assistant AI Agent** helps automate customer service by answering common questions such as:
 
-If the chatbot **cannot confidently answer a question**, it automatically requests the **customer's name and email address** so the issue can be escalated to a human support team.
+* Available products and categories
+* Store services
+* Shipping options
+* Returns and exchanges
+* Order tracking
+* Customer support
 
-AI Model
+If the chatbot **cannot confidently answer a question**, it automatically requests the **customer’s name and email address** so the issue can be escalated to a **human support team**.
+
+---
+
+# 🧠 AI Model
+
 The chatbot uses:
-GPT-5.1 for natural language understanding and responses
-Chatling.ai Agent Framework** for conversation management
+
+* **GPT-5.1** – Natural language understanding and response generation
+* **Chatling.ai Agent Framework** – Conversation management
 
 The model is designed to:
-Understand natural customer questions
-Generate helpful store-related responses
-Escalate complex queries when necessary
 
+* Understand natural customer questions
+* Generate helpful retail-related responses
+* Escalate complex queries when necessary
 
-Dataset
+---
+
+# 📊 Dataset
+
 The chatbot knowledge base was built using the following dataset:
-Dataset: Customer Shopping Trends
-Source: Kaggle
+
+**Dataset:** Customer Shopping Trends
+**Source:** Kaggle
+
 https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shopping-trends-dataset
 
 The dataset contains information such as:
- Customer purchase behavior
- Product categories
- Seasonal trends
- Shopping patterns
- Payment preferences
+
+* Customer purchase behavior
+* Product categories
+* Seasonal trends
+* Shopping patterns
+* Payment preferences
 
 This information helps the AI agent generate **context-aware retail responses**.
 
+---
 
+# ⚙️ System Workflow
 
-System Workflow
- Customer asks a question
- Chatling AI agent processes the query
- GPT-5.1 generates a response using the trained dataset and knowledge base
+1️⃣ Customer asks a question
 
-If the question is too complex or outside the dataset scope:
+2️⃣ The Chatling AI agent processes the query
 
- The chatbot requests:
- Customer Name
- Customer Email
+3️⃣ GPT-5.1 generates a response using the dataset and knowledge base
 
- The request is escalated to human customer support.
+If the question is **too complex or outside the dataset scope**:
 
+4️⃣ The chatbot requests:
 
+* Customer **Name**
+* Customer **Email**
 
-Example Chatbot Response
+5️⃣ The request is **escalated to human customer support**
 
-User Question
- Explain what services you provide.
+---
 
-Chatbot Response
-  Thanks for asking! Here’s a quick overview of the main services we provide at the store:
-  Product Sales & Catalog**
+# 💬 Example Chatbot Response
 
-  Wide range of clothing, outerwear, footwear, and accessories
-  Multiple sizes, colors, and seasonal collections (Spring, Summer, Fall, Winter)
+### User Question
 
-  Ordering & Payments
-  Online ordering through our store website
-  Support for common digital payment methods (cards, wallets depending on region)
+**Explain what services you provide**
 
-  Shipping & Delivery
-  Standard and faster shipping options depending on the location
-  Shipping cost and delivery time are shown at checkout
+### Chatbot Response
 
-  Returns & Exchanges
-  Returns or exchanges within the defined return policy period
-  Items must usually be unused with tags and proof of purchase
+Thanks for asking! Here’s a quick overview of the main services we provide at the store:
 
-  Order Tracking
-  Track order status from dispatch to delivery
-  Email notifications and order updates
+**Product Sales & Catalog**
 
-  Customer Support
-  Help with product questions, sizing, and order issues
-  Optional customer accounts to manage orders and history
-  
-  If you tell me your country or if you already placed an order, I can provide more specific details.
+* Wide range of clothing, outerwear, footwear, and accessories
+* Multiple sizes, colors, and seasonal collections (Spring, Summer, Fall, Winter)
 
-Technologies
-Chatling.ai – AI chatbot platform
-GPT-5.1 – Natural language processing
-Kaggle Dataset – Customer shopping trends data
+**Ordering & Payments**
 
-How to Use the Agent
-1. Open the chatbot interface (Chatling agent).
+* Online ordering through our store website
+* Support for common digital payment methods (cards, wallets depending on region)
+
+**Shipping & Delivery**
+
+* Standard and faster shipping options depending on location
+* Shipping cost and delivery time shown at checkout
+
+**Returns & Exchanges**
+
+* Returns or exchanges within the defined return policy period
+* Items must usually be unused with tags and proof of purchase
+
+**Order Tracking**
+
+* Track order status from dispatch to delivery
+* Email notifications and order updates
+
+**Customer Support**
+
+* Help with product questions, sizing, and order issues
+* Optional customer accounts to manage orders and history
+
+If you tell me your country or if you already placed an order, I can provide more specific details.
+
+---
+
+# 🛠 Technologies
+
+* **Chatling.ai** – AI chatbot platform
+* **GPT-5.1** – Natural language processing
+* **Kaggle Dataset** – Customer shopping trends data
+
+---
+
+# 🚀 How to Use the Agent
+
+1. Open the chatbot interface
+
 2. Ask a question related to:
-   Products
-   Shipping
-   Orders
-   Store services
+
+   * Products
+   * Shipping
+   * Orders
+   * Store services
+
 3. The AI assistant will respond automatically.
-  If the agent cannot answer the question, it will request:
-  Your Name
-  Your Email
-  so that a human support team can follow up.
 
-Limitations
-- The chatbot answers are limited to:
-    The provided dataset
-    Store policy knowledge
-- Complex issues such as **refund disputes or custom order problems** require human support.
+If the agent cannot answer the question, it will request:
 
-Future Improvements
-- Integration with real-time product databases
-- Order tracking API connection
-- Personalized product recommendations
-- Multilingual support
-- Advanced customer analytics
+* **Your Name**
+* **Your Email**
 
-License
+so that a **human support team can follow up**.
+
+---
+
+# ⚠️ Limitations
+
+The chatbot answers are limited to:
+
+* The provided dataset
+* Store policy knowledge
+
+Complex issues such as **refund disputes or custom order problems** require **human support**.
+
+---
+
+# 🔮 Future Improvements
+
+* Integration with real-time product databases
+* Order tracking API connection
+* Personalized product recommendations
+* Multilingual support
+* Advanced customer analytics
+
+---
+
+# 📄 License
+
 This project uses a publicly available dataset from Kaggle.
-Please review Kaggle dataset licensing before commercial use.
+Please review the **Kaggle dataset licensing** before commercial use.
