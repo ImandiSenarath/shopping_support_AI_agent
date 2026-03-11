@@ -1,4 +1,6 @@
 Store Assistant AI Agent
+https://share.chatling.ai/s/m8ttgDjWst7WcBa
+
 
 An AI-powered customer support chatbot designed for an online clothing store.
 The agent answers customer questions about products, services, orders, and policies using a retail shopping dataset and GPT-5.1.
